@@ -1,4 +1,5 @@
 {
+"pages_build_output_dir": "./dist",
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "moxiao-private-image-host",
   "pages_build_output_dir": "./dist",
