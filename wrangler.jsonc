@@ -12,7 +12,7 @@
     {
       "binding": "IMAGES_KV",
       // 部署前替换为你创建的 Workers KV Namespace ID。
-      "id": "3fb926d66dec4ac988286273ceab1a09"
+      "id": "69c2b57cf29f41bc81c516996a2c9043"
     }
   ]
 }
